@@ -4,6 +4,11 @@ Physics first: Every bounce, slip and rebound matters. Master the chaos.
 
 Control agile players, master the ball, and become tournament champion.
 
+### DOWNLOAD
+- **Windows (portable EXE):** [Kick it 3.6](https://github.com/Cirwilius/Kick-it/releases/latest)
+- **Browser:** open `Kick it - 3.6.html` in Chrome, Edge or Firefox
+
+
 ### MODES
 - **1 PLAYER:** vs CPU - EASY, MEDIUM, HARD, INSANE
 - **2 PLAYERS LOCAL:** Classic couch vs
