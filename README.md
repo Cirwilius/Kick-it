@@ -11,7 +11,7 @@ Control agile players, master the ball, and become tournament champion.
 
 ### MODES
 - **1 PLAYER:** vs CPU - EASY, MEDIUM, HARD, INSANE
-- **2 PLAYERS LOCAL:** Classic couch vs
+- **2 PLAYERS LOCAL:** Classic couch versus
 - **2v2 TEAMS:** Play with a bot teammate, customize rival bots
 - **ONLINE MULTIPLAYER:** Host a room, Join by ID or Quick Play
 - **TOURNAMENT:** 4 / 8 / 16 players bracket - Quarterfinals, Semifinals, Final
